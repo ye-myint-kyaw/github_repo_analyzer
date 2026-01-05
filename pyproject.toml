@@ -17,3 +17,6 @@ packages = [{include = "github_repo_analyzer", from = "src"}]
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+github-analyze = "github_repo_analyzer.main:main"
