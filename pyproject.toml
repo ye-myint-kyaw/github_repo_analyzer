@@ -1,0 +1,19 @@
+[project]
+name = "github-repo-analyzer"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Ye Myint Kyaw",email = "yemyintkyaw241220@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "requests (>=2.32.5,<3.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "github_repo_analyzer", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
